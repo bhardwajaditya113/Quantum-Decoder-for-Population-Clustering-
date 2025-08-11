@@ -1,0 +1,10 @@
+pandas>=1.4
+numpy
+requests
+scikit-learn
+pennylane>=0.28
+matplotlib
+plotly
+pycountry
+tqdm
+jupyterlab
